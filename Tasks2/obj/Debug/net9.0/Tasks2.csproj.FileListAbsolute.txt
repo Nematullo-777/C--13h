@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\bin\Debug\net9.0\Tasks2.exe
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\bin\Debug\net9.0\Tasks2.deps.json
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\bin\Debug\net9.0\Tasks2.runtimeconfig.json
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\bin\Debug\net9.0\Tasks2.dll
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\bin\Debug\net9.0\Tasks2.pdb
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.AssemblyInfo.cs
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.dll
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\refint\Tasks2.dll
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.pdb
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\Tasks2.genruntimeconfig.cache
+C:\Users\user\Desktop\Day-13\Homework\Tasks2\obj\Debug\net9.0\ref\Tasks2.dll
