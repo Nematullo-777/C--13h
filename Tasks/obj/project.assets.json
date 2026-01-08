@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Desktop\\Day-13\\Homework\\Tasks\\Tasks.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Desktop\\C#-2\\C#\\Day-13\\Homework\\Tasks\\Tasks.csproj",
       "projectName": "Tasks",
-      "projectPath": "C:\\Users\\user\\Desktop\\Day-13\\Homework\\Tasks\\Tasks.csproj",
+      "projectPath": "C:\\Users\\user\\Desktop\\C#-2\\C#\\Day-13\\Homework\\Tasks\\Tasks.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Desktop\\Day-13\\Homework\\Tasks\\obj\\",
+      "outputPath": "C:\\Users\\user\\Desktop\\C#-2\\C#\\Day-13\\Homework\\Tasks\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"
